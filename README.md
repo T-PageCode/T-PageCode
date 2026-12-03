@@ -1,5 +1,4 @@
 # Hello!我是T-PageCode👋
-**写前端、后端、底层**<br>
 正在研究 Minecraft...<br>
 因为学业原因缓更<br><hr>
 [![Skills](https://skillicons.dev/icons?i=html,css,javascript,cpp,c,cs,python&perline=8)](https://skillicons.dev)
@@ -30,27 +29,6 @@ T-PageCode:主要开发与发布<br>
 H-PageCode:备份/应急/演示/测试<br>
 D-PageCode:实验/演示/交流<br>
 这些均由同一人管理，我使用不同的浏览器进行物理隔离并每个浏览器登录一个账号。
-</details>
-
-<details>
-<summary>💬虚拟机</summary>
-<br>
-Windows 11 26H2 Insider Preview&nbsp;&nbsp;&nbsp;&nbsp;
-Windows 10 22H2&nbsp;&nbsp;&nbsp;&nbsp;
-Windows 8.1&nbsp;&nbsp;&nbsp;&nbsp;
-Windows 8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-Windows 7&nbsp;&nbsp;&nbsp;&nbsp;
-Windows Vista&nbsp;&nbsp;&nbsp;&nbsp;
-Windows XP&nbsp;&nbsp;&nbsp;&nbsp;
-Windows 98&nbsp;&nbsp;&nbsp;&nbsp;
-Windows 95&nbsp;&nbsp;&nbsp;&nbsp;
-MS-DOS 7.10&nbsp;&nbsp;&nbsp;&nbsp;
-MS-DOS 5.00&nbsp;&nbsp;&nbsp;&nbsp;
-Ubuntu 26.04&nbsp;&nbsp;&nbsp;&nbsp;
-Zorin OS 18.1 Core&nbsp;&nbsp;&nbsp;&nbsp;
-HelloPrint&nbsp;&nbsp;&nbsp;&nbsp;
-TPC-Console&nbsp;&nbsp;&nbsp;&nbsp;
-macOS 13&nbsp;&nbsp;&nbsp;&nbsp;
 </details>
 
 <details>
