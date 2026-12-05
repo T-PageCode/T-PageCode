@@ -1,5 +1,5 @@
 # Hello!我是T-PageCode👋
-正在研究 Minecraft...<br>
+正在研究 Minecraft...没时间提交<br>
 因为学业原因缓更<br><hr>
 [![Skills](https://skillicons.dev/icons?i=html,css,javascript,cpp,c,cs,python&perline=8)](https://skillicons.dev)
 [![My Tools](https://skillicons.dev/icons?i=vscode,visualstudio,vim,git,github&perline=8)](https://skillicons.dev)
